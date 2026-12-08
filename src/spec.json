@@ -1,0 +1,315 @@
+{
+  "title": "Gestione manutenzione del verde pubblico",
+  "description": "Smistamento e monitoraggio delle richieste di manutenzione del verde per quartiere, priorità e stato di lavorazione.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "richieste-verde",
+      "title": "Richieste di manutenzione",
+      "description": "Bacheca delle segnalazioni con priorità e avanzamento dei lavori nei giardini e negli spazi verdi.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "8"
+        },
+        {
+          "label": "Priorità alta",
+          "value": "2"
+        },
+        {
+          "label": "In sopralluogo",
+          "value": "2"
+        },
+        {
+          "label": "Completate",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero richiesta",
+        "Quartiere",
+        "Area verde",
+        "Intervento richiesto",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "RV-0371",
+          "Lumo",
+          "Giardino delle Vele",
+          "Potatura siepi",
+          "Alta",
+          "Nuova"
+        ],
+        [
+          "RV-0372",
+          "Nubi",
+          "Parco delle Lanterne",
+          "Rimozione ramo caduto",
+          "Alta",
+          "In sopralluogo"
+        ],
+        [
+          "RV-0373",
+          "Vela",
+          "Prato delle Fonti",
+          "Ripristino irrigazione",
+          "Media",
+          "Assegnata"
+        ],
+        [
+          "RV-0374",
+          "Lumo",
+          "Boschetto Azzurro",
+          "Raccolta rami",
+          "Bassa",
+          "Completata"
+        ],
+        [
+          "RV-0375",
+          "Nubi",
+          "Giardino dei Cerchi",
+          "Sfalcio erba",
+          "Media",
+          "Nuova"
+        ],
+        [
+          "RV-0376",
+          "Vela",
+          "Parco delle Lanterne",
+          "Controllo giochi e aiuole",
+          "Bassa",
+          "Completata"
+        ],
+        [
+          "RV-0377",
+          "Lumo",
+          "Prato delle Fonti",
+          "Verifica alberi inclinati",
+          "Alta",
+          "In sopralluogo"
+        ],
+        [
+          "RV-0378",
+          "Nubi",
+          "Boschetto Azzurro",
+          "Riparazione recinzione",
+          "Media",
+          "Assegnata"
+        ]
+      ],
+      "form": [
+        "Numero richiesta",
+        "Quartiere",
+        "Area verde",
+        "Intervento richiesto",
+        "Priorità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "assegnazioni-interventi",
+      "title": "Assegnazioni e interventi",
+      "description": "Elenco delle squadre inventate e degli interventi programmati per le richieste assegnate.",
+      "metrics": [
+        {
+          "label": "Interventi assegnati",
+          "value": "4"
+        },
+        {
+          "label": "Squadre coinvolte",
+          "value": "3"
+        },
+        {
+          "label": "In attesa di avvio",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero richiesta",
+        "Quartiere",
+        "Squadra",
+        "Intervento",
+        "Stato",
+        "Nota operativa"
+      ],
+      "rows": [
+        [
+          "RV-0373",
+          "Vela",
+          "Squadra Fronde",
+          "Ripristino irrigazione",
+          "In attesa",
+          "Verificare la centralina"
+        ],
+        [
+          "RV-0378",
+          "Nubi",
+          "Squadra Sentieri",
+          "Riparazione recinzione",
+          "In attesa",
+          "Predisporre i materiali"
+        ],
+        [
+          "RV-0372",
+          "Nubi",
+          "Squadra Chiome",
+          "Rimozione ramo caduto",
+          "In corso",
+          "Area delimitata"
+        ],
+        [
+          "RV-0377",
+          "Lumo",
+          "Squadra Fronde",
+          "Verifica alberi inclinati",
+          "In corso",
+          "Controllo dopo vento"
+        ],
+        [
+          "RV-0381",
+          "Vela",
+          "Squadra Sentieri",
+          "Pulizia bordo aiuole",
+          "Completato",
+          "Area riordinata"
+        ],
+        [
+          "RV-0382",
+          "Lumo",
+          "Squadra Chiome",
+          "Potatura arbusto",
+          "Completato",
+          "Residui raccolti"
+        ],
+        [
+          "RV-0383",
+          "Nubi",
+          "Squadra Fronde",
+          "Controllo irrigatori",
+          "Programmato",
+          "Ricambio disponibile"
+        ],
+        [
+          "RV-0384",
+          "Vela",
+          "Squadra Sentieri",
+          "Rimozione infestanti",
+          "Programmato",
+          "Intervento leggero"
+        ]
+      ],
+      "form": [
+        "Numero richiesta",
+        "Quartiere",
+        "Squadra",
+        "Intervento",
+        "Stato",
+        "Nota operativa"
+      ]
+    },
+    {
+      "id": "aree-verdi",
+      "title": "Aree verdi e controlli",
+      "description": "Riepilogo delle aree verdi seguite e degli ultimi controlli di manutenzione.",
+      "metrics": [
+        {
+          "label": "Aree monitorate",
+          "value": "8"
+        },
+        {
+          "label": "Controlli da pianificare",
+          "value": "3"
+        },
+        {
+          "label": "Aree senza criticità",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Area verde",
+        "Quartiere",
+        "Categoria",
+        "Ultimo controllo",
+        "Esito",
+        "Priorità di verifica"
+      ],
+      "rows": [
+        [
+          "Giardino delle Vele",
+          "Lumo",
+          "Giardino",
+          "12/06/2025",
+          "Da verificare",
+          "Media"
+        ],
+        [
+          "Parco delle Lanterne",
+          "Nubi",
+          "Parco",
+          "13/06/2025",
+          "Ramo rimosso",
+          "Bassa"
+        ],
+        [
+          "Prato delle Fonti",
+          "Vela",
+          "Prato",
+          "14/06/2025",
+          "Irrigazione irregolare",
+          "Alta"
+        ],
+        [
+          "Boschetto Azzurro",
+          "Lumo",
+          "Boschetto",
+          "14/06/2025",
+          "Regolare",
+          "Bassa"
+        ],
+        [
+          "Giardino dei Cerchi",
+          "Nubi",
+          "Giardino",
+          "15/06/2025",
+          "Sfalcio necessario",
+          "Media"
+        ],
+        [
+          "Parco delle Lanterne",
+          "Vela",
+          "Parco",
+          "16/06/2025",
+          "Regolare",
+          "Bassa"
+        ],
+        [
+          "Prato delle Fonti",
+          "Lumo",
+          "Prato",
+          "16/06/2025",
+          "Alberi da controllare",
+          "Alta"
+        ],
+        [
+          "Boschetto Azzurro",
+          "Nubi",
+          "Boschetto",
+          "17/06/2025",
+          "Recinzione da riparare",
+          "Media"
+        ]
+      ],
+      "form": [
+        "Area verde",
+        "Quartiere",
+        "Categoria",
+        "Ultimo controllo",
+        "Esito",
+        "Priorità di verifica"
+      ]
+    }
+  ],
+  "layout": "bacheca"
+}
